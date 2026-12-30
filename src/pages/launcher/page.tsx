@@ -2,15 +2,15 @@
 
 import { lazy, Suspense, useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { useAssistantAvailability } from "@mailflare/plugin-sdk/host/app/(dashboard)/use-assistant-availability";
-import { authFetch } from "@mailflare/plugin-sdk/host/lib/auth/client";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { usePageLoading } from "@mailflare/plugin-sdk/host/components/page-loading";
-import { AppIcon } from "@mailflare/plugin-sdk/host/design-system";
-import { useVisibleApps } from "@mailflare/plugin-sdk/host/plugins/use-visible-apps";
+import { useAssistantAvailability } from "@genius/workspace-plugin-sdk/host/app/(dashboard)/use-assistant-availability";
+import { authFetch } from "@genius/workspace-plugin-sdk/host/lib/auth/client";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { usePageLoading } from "@genius/workspace-plugin-sdk/host/components/page-loading";
+import { AppIcon } from "@genius/workspace-plugin-sdk/host/design-system";
+import { useVisibleApps } from "@genius/workspace-plugin-sdk/host/plugins/use-visible-apps";
 
 // Only downloaded when the assistant is on for this account.
-const AgentPanel = lazy(() => import("@mailflare/plugin-sdk/host/components/agent/agent-panel").then((module) => ({ default: module.AgentPanel })));
+const AgentPanel = lazy(() => import("@genius/workspace-plugin-sdk/host/components/agent/agent-panel").then((module) => ({ default: module.AgentPanel })));
 
 const noChanges = () => () => undefined;
 

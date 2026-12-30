@@ -1,15 +1,15 @@
 "use client";
 
 import { Suspense, useState, type ReactNode } from "react";
-import { AuthGuard } from "@mailflare/plugin-sdk/host/components/auth/auth-guard";
-import { useBranding } from "@mailflare/plugin-sdk/host/components/branding-provider";
-import { ComposeProvider } from "@mailflare/plugin-sdk/host/components/compose/compose-context";
-import { FloatingComposer } from "@mailflare/plugin-sdk/host/components/compose/floating-composer";
-import { MailboxProvider } from "@mailflare/plugin-sdk/host/components/mailbox-provider";
-import { MailboxSelector } from "@mailflare/plugin-sdk/host/components/mailbox-selector";
-import { SettingsModal } from "@mailflare/plugin-sdk/host/components/settings/settings-modal";
-import { SkipToContent } from "@mailflare/plugin-sdk/host/components/skip-to-content";
-import { AppPageGate } from "@mailflare/plugin-sdk/host/plugins/app-page-gate";
+import { AuthGuard } from "@genius/workspace-plugin-sdk/host/components/auth/auth-guard";
+import { useBranding } from "@genius/workspace-plugin-sdk/host/components/branding-provider";
+import { ComposeProvider } from "@genius/workspace-plugin-sdk/host/components/compose/compose-context";
+import { FloatingComposer } from "@genius/workspace-plugin-sdk/host/components/compose/floating-composer";
+import { MailboxProvider } from "@genius/workspace-plugin-sdk/host/components/mailbox-provider";
+import { MailboxSelector } from "@genius/workspace-plugin-sdk/host/components/mailbox-selector";
+import { SettingsModal } from "@genius/workspace-plugin-sdk/host/components/settings/settings-modal";
+import { SkipToContent } from "@genius/workspace-plugin-sdk/host/components/skip-to-content";
+import { AppPageGate } from "@genius/workspace-plugin-sdk/host/plugins/app-page-gate";
 
 /** The installation's icon and name. The icon falls back to the default one if it cannot load. */
 function Brand() {

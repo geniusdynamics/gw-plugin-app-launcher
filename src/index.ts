@@ -1,4 +1,4 @@
-import { definePlugin } from "@mailflare/plugin-sdk";
+import { definePlugin } from "@genius/workspace-plugin-sdk";
 
 /** The Launcher app: one screen with every app the account can open. It stores nothing. */
 export default definePlugin({
